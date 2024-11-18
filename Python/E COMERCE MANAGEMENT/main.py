@@ -3,6 +3,8 @@ from product import Product
 from order import Order
 from shopping_ap import ShoppingApp
 
+import utils.transport
+import utils.session
 Agora=ShoppingApp("Agora")
 
 

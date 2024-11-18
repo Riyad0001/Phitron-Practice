@@ -6,3 +6,5 @@
 
 # Ignore executables
 *.exe
+config.bat
+node_modules
